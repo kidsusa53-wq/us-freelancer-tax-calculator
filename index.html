@@ -191,7 +191,7 @@ summary{cursor:pointer;font-weight:700;color:var(--navy)}
     <li><strong>IRS Deadlines Calendar (.ics)</strong> — all 2026–2027 quarterly deadlines with 14-day &amp; 3-day reminders, 1-click import to Google / Apple Calendar.</li>
     <li><strong>Top 35 Freelancer Write-Off Cheatsheet</strong> — printable Safe-Harbor + deductions checklist.</li>
   </ul>
-  <a class="btn btn-teal" id="upgradeBtn" href="#upgrade">Get the $12 Pro Tax Pack →</a>
+  <a class="btn btn-teal" id="upgradeBtn" href="https://ukusa.gumroad.com/l/us-freelancer-pro-tax-pack-2026-2027" target="_blank" rel="noopener noreferrer">Get the $12 Pro Tax Pack →</a>
   <p style="font-size:13px;color:#57534e;margin:10px 0 0;text-align:center">You just calculated your number — now keep it on track all year.</p>
 </section>
 
@@ -202,7 +202,7 @@ summary{cursor:pointer;font-weight:700;color:var(--navy)}
 
 <script>
 // Paste your payment link here later — e.g. "https://buy.stripe.com/..." or your Gumroad / Lemon Squeezy link.
-const CHECKOUT_URL = "#upgrade";
+const CHECKOUT_URL = "https://ukusa.gumroad.com/l/us-freelancer-pro-tax-pack-2026-2027";
 
 const STANDARD_DEDUCTION = { single: 16100, married: 32200, hoh: 24150 };
 const STATUS_LABEL = { single: "Single", married: "Married Filing Jointly", hoh: "Head of Household" };
@@ -363,7 +363,7 @@ if(typeof document!=="undefined"){
     render();
   });
   const up=document.getElementById("upgradeBtn");
-  if(CHECKOUT_URL && CHECKOUT_URL!=="#upgrade"){ up.href=CHECKOUT_URL; }
+  if(CHECKOUT_URL && CHECKOUT_URL!=="#upgrade"){ up.href=CHECKOUT_URL; up.target="_blank"; up.rel="noopener noreferrer"; }
   render();
 }
 </script>
